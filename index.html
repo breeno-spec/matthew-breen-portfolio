@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matthew Breen — Music marketing & creative</title>
+    <meta
+      name="description"
+      content="Matthew Breen is a music marketing and creative professional in Manchester and London, with campaign experience and a background in sound and video."
+    />
+    <meta name="theme-color" content="#09090a" />
+    <meta property="og:title" content="Matthew Breen" />
+    <meta property="og:image" content="og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" data-brand>MB</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+        <nav class="site-nav" id="site-nav" data-nav aria-label="Primary"></nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="hero-name">
+        <div class="wrap hero-grid">
+          <p class="kicker" data-hero-kicker></p>
+          <h1 id="hero-name" data-hero-name></h1>
+          <p class="hero-role">
+            <span data-hero-role></span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-hero-location></span>
+          </p>
+          <p class="hero-intro" data-hero-intro></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" data-hero-primary href="#work"></a>
+            <a class="btn btn-ghost" data-hero-secondary href="#contact"></a>
+          </div>
+        </div>
+        <div class="genre-marquee" aria-hidden="true">
+          <div class="genre-track" data-marquee></div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">01</p>
+            <h2 id="about-heading" data-about-heading></h2>
+          </div>
+          <p class="lead" data-about-lead></p>
+          <div class="about-copy" data-about-copy></div>
+          <dl class="facts" data-about-facts></dl>
+          <ul class="genre-list" data-about-genres></ul>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">02</p>
+            <h2 id="skills-heading" data-skills-heading></h2>
+          </div>
+          <p class="lead" data-skills-lead></p>
+          <div class="skill-grid" data-skills-grid></div>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">03</p>
+            <h2 id="work-heading" data-work-heading></h2>
+          </div>
+          <p class="lead" data-work-lead></p>
+          <div class="work-grid" data-work-grid></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="writing" aria-labelledby="writing-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">04</p>
+            <h2 id="writing-heading" data-writing-heading></h2>
+          </div>
+          <div class="empty-state" data-writing-empty>
+            <p class="empty-kicker">Journal</p>
+            <h3 data-writing-title></h3>
+            <p data-writing-body></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="wrap contact-wrap">
+          <div class="section-head">
+            <p class="section-index">05</p>
+            <h2 id="contact-heading" data-contact-heading></h2>
+          </div>
+          <p class="lead" data-contact-lead></p>
+          <div class="contact-actions" data-contact-actions></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p data-footer-note></p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="wrap noscript">
+        <p>
+          Matthew Breen — Music marketing & creative, Manchester / London.
+          Enable JavaScript to view the full portfolio, or visit
+          <a href="https://www.linkedin.com/in/matthew-breen1">LinkedIn</a>.
+        </p>
+      </div>
+    </noscript>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
